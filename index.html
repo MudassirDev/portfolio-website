@@ -415,11 +415,11 @@ if("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-moti
 </script>
 <script>
 /* EDIT YOUR DETAILS HERE */
-const SITE={name:"Mudassir Bilal",email:"mudassir@mudassirbilal.com",linkedin:"https://www.linkedin.com/in/mudassirdev1",github:"https://github.com/MudassirDev"};
+const SITE={name:"Mudassir Bilal",email:"mudassir@mudassirbilal.com",logoName:"Mudassir B",linkedin:"https://www.linkedin.com/in/mudassirdev1",github:"https://github.com/MudassirDev"};
 document.title=SITE.name+" — Shopify Developer";
 document.querySelectorAll("[data-name]").forEach(e=>e.textContent=SITE.name);
 document.querySelectorAll("[data-name-upper]").forEach(e=>e.textContent=SITE.name.toUpperCase());
-document.querySelectorAll("[data-name-logo]").forEach(e=>e.textContent=SITE.name.toUpperCase());
+document.querySelectorAll("[data-name-logo]").forEach(e=>e.textContent=SITE.logoName.toUpperCase());
 document.querySelectorAll("[data-email]").forEach(e=>e.href="mailto:"+SITE.email+(e.dataset.subject?"?subject="+encodeURIComponent(e.dataset.subject):""));
 document.querySelectorAll("[data-linkedin]").forEach(e=>e.href=SITE.linkedin);
 document.querySelectorAll("[data-github]").forEach(e=>e.href=SITE.github);
